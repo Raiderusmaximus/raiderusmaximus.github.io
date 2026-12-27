@@ -11,6 +11,9 @@
 <link rel="stylesheet" href="villitech-styles.css">
 <style>
 @media(min-width:1000px){.services-grid .plaque:nth-child(7){grid-column:2;}}
+.v-glow{position:absolute;left:35.3%;top:0;width:29.75%;height:auto;mix-blend-mode:screen;pointer-events:none;animation:vPulse 3s ease-in-out infinite;}
+@keyframes vPulse{0%,100%{opacity:.3;}50%{opacity:1;}}
+@media(prefers-reduced-motion:reduce){.v-glow{animation:none;opacity:.7;}}
 </style>
 </head>
 <body>
@@ -37,6 +40,7 @@
 
 <header class="hero">
   <img class="hero-banner" src="images/villitech-banner.png" alt="Villitech Dezines & Graphix — vintage craftsmanship, future vision, exceptional design. Logo & branding, digital art & illustration, book & CD covers, game development, website design, apparel & merch design.">
+  <img class="v-glow" src="images/v-glow.png" alt="">
   <div class="hero-fade"></div>
   <div class="hero-sub">
     <p>Design and IT consulting built on the same instrument: precision, craft, and an eye for detail.</p>
