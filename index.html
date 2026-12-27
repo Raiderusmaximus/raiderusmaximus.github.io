@@ -3,134 +3,131 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Game Development | Villitech Dezines &amp; Graphix</title>
-<meta name="description" content="Original games built in Python and OpenGL by Villitech Dezines &amp; Graphix, including Enceladus Lander 2 and Raider Pocket Passer, released on itch.io.">
+<title>Villitech Dezines &amp; Graphix | Design + IT Consulting — Fresno, CA</title>
+<meta name="description" content="Villitech Dezines &amp; Graphix — logo, branding, illustration, print, web design, and IT consulting based in Fresno, California.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="villitech-styles.css">
-<style>
-.container{max-width:1000px;}
-.game-shot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;aspect-ratio:16/9;margin:0 0 18px;text-decoration:none;color:var(--ink-dim);border:1px solid var(--line);background:radial-gradient(ellipse at 50% 40%,#16303a 0%,var(--panel) 65%,var(--bg) 100%);transition:border-color .3s ease,color .3s ease;}
-.game-shot svg{width:54px;height:54px;color:var(--teal);}
-.game-shot strong{font-family:'Cinzel',serif;font-size:1.15rem;letter-spacing:0.08em;color:var(--ink);}
-.game-shot span{font-size:0.74rem;letter-spacing:0.12em;text-transform:uppercase;}
-.game-shot:hover{border-color:var(--teal);color:var(--teal);}
-.video-wrap{position:relative;aspect-ratio:16/9;margin:0 0 18px;border:1px solid var(--line);}
-.video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
-.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;grid-auto-rows:1fr;align-items:stretch;}
-@media(max-width:760px){.gallery{grid-template-columns:minmax(0,1fr);}}
-.app-card,.slot{min-width:0;}
-.app-card{display:flex;flex-direction:column;}
-.app-card .btn{margin-top:auto;align-self:flex-start;}
-.app-card .tech-tags{margin-bottom:18px;}
-</style>
 </head>
 <body>
 
 <nav class="site-nav">
-<div class="container">
-<span class="brand">
-<button class="gear-btn" id="gearBtn" type="button" aria-label="Spin the gears">
-<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 8.4a3.6 3.6 0 1 0 0 7.2 3.6 3.6 0 0 0 0-7.2zm9.3 2.55-1.84-.31a7.8 7.8 0 0 0-.5-1.2l1.1-1.5a.85.85 0 0 0-.09-1.1l-1.4-1.4a.85.85 0 0 0-1.1-.09l-1.5 1.1a7.8 7.8 0 0 0-1.2-.5l-.31-1.84A.85.85 0 0 0 13.6 3h-2a.85.85 0 0 0-.84.71l-.31 1.84a7.8 7.8 0 0 0-1.2.5l-1.5-1.1a.85.85 0 0 0-1.1.09l-1.4 1.4a.85.85 0 0 0-.09 1.1l1.1 1.5a7.8 7.8 0 0 0-.5 1.2l-1.84.31A.85.85 0 0 0 3 12.4v2a.85.85 0 0 0 .71.84l1.84.31c.13.42.3.82.5 1.2l-1.1 1.5a.85.85 0 0 0 .09 1.1l1.4 1.4a.85.85 0 0 0 1.1.09l1.5-1.1c.38.2.78.37 1.2.5l.31 1.84a.85.85 0 0 0 .84.71h2a.85.85 0 0 0 .84-.71l.31-1.84c.42-.13.82-.3 1.2-.5l1.5 1.1a.85.85 0 0 0 1.1-.09l1.4-1.4a.85.85 0 0 0 .09-1.1l-1.1-1.5c.2-.38.37-.78.5-1.2l1.84-.31a.85.85 0 0 0 .71-.84v-2a.85.85 0 0 0-.71-.84z"/></svg>
-</button>
-VILLITECH
-</span>
-<a class="back-link" href="index.html#services">
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg>
-Back to Services
-</a>
-</div>
+  <div class="container">
+    <span class="brand">
+      <button class="gear-btn" id="gearBtn" type="button" aria-label="Spin the gears">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 8.4a3.6 3.6 0 1 0 0 7.2 3.6 3.6 0 0 0 0-7.2zm9.3 2.55-1.84-.31a7.8 7.8 0 0 0-.5-1.2l1.1-1.5a.85.85 0 0 0-.09-1.1l-1.4-1.4a.85.85 0 0 0-1.1-.09l-1.5 1.1a7.8 7.8 0 0 0-1.2-.5l-.31-1.84A.85.85 0 0 0 13.6 3h-2a.85.85 0 0 0-.84.71l-.31 1.84a7.8 7.8 0 0 0-1.2.5l-1.5-1.1a.85.85 0 0 0-1.1.09l-1.4 1.4a.85.85 0 0 0-.09 1.1l1.1 1.5a7.8 7.8 0 0 0-.5 1.2l-1.84.31A.85.85 0 0 0 3 12.4v2a.85.85 0 0 0 .71.84l1.84.31c.13.42.3.82.5 1.2l-1.1 1.5a.85.85 0 0 0 .09 1.1l1.4 1.4a.85.85 0 0 0 1.1.09l1.5-1.1c.38.2.78.37 1.2.5l.31 1.84a.85.85 0 0 0 .84.71h2a.85.85 0 0 0 .84-.71l.31-1.84c.42-.13.82-.3 1.2-.5l1.5 1.1a.85.85 0 0 0 1.1-.09l1.4-1.4a.85.85 0 0 0 .09-1.1l-1.1-1.5c.2-.38.37-.78.5-1.2l1.84-.31a.85.85 0 0 0 .71-.84v-2a.85.85 0 0 0-.71-.84z"/></svg>
+      </button>
+      VILLITECH
+    </span>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </nav>
 
-<header class="project-hero">
-<div class="container">
-<span class="eyebrow">Game Development</span>
-<h1>Original Games</h1>
-<p>Games designed and built from scratch in Python, from the physics and the graphics to the sound, the scoring, and the release on itch.io.</p>
-</div>
+<header class="hero">
+  <img class="hero-banner" src="images/villitech-banner.png" alt="Villitech Dezines & Graphix — vintage craftsmanship, future vision, exceptional design. Logo & branding, digital art & illustration, book & CD covers, game development, website design, apparel & merch design.">
+  <div class="hero-fade"></div>
+  <div class="hero-sub">
+    <p>Design and IT consulting built on the same instrument: precision, craft, and an eye for detail.</p>
+    <a class="btn" href="#contact">Start a Project</a>
+  </div>
 </header>
 
-<section class="gallery container">
+<section class="section" id="services">
+  <div class="container">
+    <span class="eyebrow reveal">What We Build</span>
+    <h2 class="section-title reveal">Services</h2>
+    <div class="section-rule reveal"></div>
 
-<div class="app-card">
-<h2>Enceladus Lander 2</h2>
-<p class="app-desc">A physics-based lander game set on Saturn's icy moon Enceladus. Guide the lander down past erupting water geysers, manage thrust and fuel, and set a score on the leaderboard. Built in Python with PyOpenGL and released on itch.io.</p>
-<ul class="app-features">
-<li>Three narrative difficulty scenarios</li>
-<li>Erupting geysers as hazards, with steam sound effects</li>
-<li>High score leaderboard</li>
-<li>Self-playing demo mode</li>
-<li>Crash sequence with astronauts ejected into space</li>
-</ul>
-<div class="tech-tags">
-<span>Python</span>
-<span>Pygame</span>
-<span>PyOpenGL</span>
-<span>Game Design</span>
-</div>
-<a class="btn" href="https://raiderusmaxx.itch.io/enceladus-lander-2" target="_blank" rel="noopener">Play on itch.io</a>
-<div class="cap">Desktop game, released on itch.io</div>
-</div>
+    <div class="services-grid">
 
-<div class="app-card">
-<h2>Raider Pocket Passer</h2>
-<div class="video-wrap">
-<iframe src="https://www.youtube.com/embed/XS5G-b4dLCI" title="Raider Pocket Passer video" loading="lazy" allowfullscreen></iframe>
-</div>
-<p class="app-desc">A brick-breaker arcade game where you play the quarterback. Clear all 32 NFL team bricks to reach the Super Bowl, then take on the Super Bowl Challenge. Built in Python with Pygame and playable right in your browser on itch.io.</p>
-<ul class="app-features">
-<li>32 NFL team bricks to break</li>
-<li>Level 2 adds a faster football and a golden Extra Football brick that keeps your drive alive</li>
-<li>Level 3 Super Bowl Challenge against a random opponent, with a 120 second clock</li>
-<li>Retro arcade style</li>
-<li>Plays in the browser, no download needed</li>
-</ul>
-<div class="tech-tags">
-<span>Python</span>
-<span>Pygame</span>
-<span>HTML5</span>
-<span>Game Design</span>
-</div>
-<a class="btn" href="https://raiderusmaxx.itch.io/raider" target="_blank" rel="noopener">Play on itch.io</a>
-<div class="cap">Browser game, released on itch.io</div>
-</div>
+      <a class="plaque plaque-link reveal" href="logo-branding.html">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/><circle cx="12" cy="12" r="2.4"/></svg></div>
+        <h3>Logo &amp; Branding</h3>
+        <p>Marks and identity systems built to hold up on a business card or a billboard.</p>
+        <span class="plaque-cta">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l5 6-5 6"/></svg></span>
+      </a>
 
-<div class="app-card">
-<h2>Enceladus Lander</h2>
-<p class="app-desc">The original lander game set on Saturn's icy moon Enceladus. Guide the lander onto the pad, dodge the geysers, and bring the crew home safely. Score for a gentle, upright landing, with bonus points for leftover fuel.</p>
-<ul class="app-features">
-<li>Three scenarios, each with a different fuel amount</li>
-<li>Faster geysers in the third scenario</li>
-<li>Top 10 high scores saved on your computer</li>
-<li>Pause and leaderboard keys built in</li>
-</ul>
-<div class="tech-tags">
-<span>Python</span>
-<span>Pygame</span>
-<span>Game Design</span>
-</div>
-<a class="btn" href="https://raiderusmaxx.itch.io/enceladus-lander" target="_blank" rel="noopener">Get it on itch.io</a>
-<div class="cap">Windows download, released on itch.io</div>
-</div>
+      <a class="plaque plaque-link reveal" href="digital-art.html">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="4" width="14" height="16" rx="1"/><path d="M17 17.5l4-4 -2.2-2.2 -4 4z"/></svg></div>
+        <h3>Digital Art &amp; Illustration</h3>
+        <p>Original artwork for covers, posters, characters, and anything that needs a hand-drawn feel.</p>
+        <span class="plaque-cta">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l5 6-5 6"/></svg></span>
+      </a>
 
-<div class="slot">
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="7" width="18" height="10" rx="5"/><path d="M8 10v4M6 12h4"/><circle cx="15.5" cy="11" r="0.8" fill="currentColor" stroke="none"/><circle cx="17.5" cy="13" r="0.8" fill="currentColor" stroke="none"/></svg>
-<span>Coming Soon</span>
-</div>
+      <a class="plaque plaque-link reveal" href="application-development.html">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/><circle cx="12" cy="19.2" r="0.6" fill="currentColor" stroke="none"/></svg></div>
+        <h3>Application Development</h3>
+        <p>Full-stack web apps built end to end: Flask/SQLite backends, live deployment, and real-world features like barcode scanning and reporting.</p>
+        <span class="plaque-cta">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l5 6-5 6"/></svg></span>
+      </a>
 
+      <a class="plaque plaque-link reveal" href="game-development.html">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="7" width="18" height="10" rx="5"/><path d="M8 10v4M6 12h4"/><circle cx="15.5" cy="11" r="0.8" fill="currentColor" stroke="none"/><circle cx="17.5" cy="13" r="0.8" fill="currentColor" stroke="none"/></svg></div>
+        <h3>Game Development</h3>
+        <p>Original games built in Python and OpenGL, from the physics and graphics to the sound and the release on itch.io.</p>
+        <span class="plaque-cta">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l5 6-5 6"/></svg></span>
+      </a>
+
+      <a class="plaque plaque-link reveal" href="website-design.html">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 4 5.8 4 9s-1.4 6.4-4 9c-2.6-2.6-4-5.8-4-9s1.4-6.4 4-9z"/></svg></div>
+        <h3>Website Design</h3>
+        <p>Clean, fast sites that load right the first time, from one-pagers to full small-business builds.</p>
+        <span class="plaque-cta">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l5 6-5 6"/></svg></span>
+      </a>
+
+      <a class="plaque plaque-link reveal" href="apparel-merch.html">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 3l4 2.5L16 3l3 3-2.5 2.5V21H7.5V8.5L5 6z"/></svg></div>
+        <h3>Apparel &amp; Merch Design</h3>
+        <p>Print-ready art for shirts, hats, and merch, sized and separated for the printer you're using.</p>
+        <span class="plaque-cta">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l5 6-5 6"/></svg></span>
+      </a>
+
+    </div>
+  </div>
 </section>
 
-<div class="cta-row container">
-<a class="btn" href="index.html#contact">Start Your Own Project</a>
-</div>
+<section class="section section-alt" id="about">
+  <div class="container">
+    <div class="about-wrap">
+      <div class="about-emblem reveal">
+        <svg viewBox="0 0 200 200" fill="none" stroke="var(--brass)" stroke-width="1">
+          <circle cx="100" cy="100" r="92" stroke="var(--brass-dim)"/>
+          <circle cx="100" cy="100" r="74"/>
+          <g stroke="var(--teal)" stroke-width="0.8" opacity="0.7">
+            <path d="M100 26v18M100 156v18M26 100h18M156 100h18"/>
+            <path d="M48 48l13 13M152 48l-13 13M48 152l13-13M152 152l-13-13"/>
+          </g>
+          <path d="M62 52L100 142L138 52" fill="none" stroke="var(--brass)" stroke-width="15" stroke-linecap="square" stroke-linejoin="miter"/>
+        </svg>
+      </div>
+      <div class="about-copy reveal">
+        <span class="eyebrow" style="text-align:left;display:block;">Who's Behind It</span>
+        <h2>About Villitech</h2>
+        <p>Villitech Dezines &amp; Graphix is a Fresno, California design and IT consulting studio run by <strong>Joseph Villicano</strong>. The work spans two disciplines that don't usually share a desk: visual design and hands-on technical support.</p>
+        <p>That combination means projects get built the way they're meant to run, not just look good in a mockup. A logo gets handed off in the right file formats. A website gets built to actually load fast and stay online. A flyer gets sized correctly for the printer before it's ever sent.</p>
+        <p>Every project starts with the same question: what does this actually need to do its job well? The rest, the gears and the brass trim, is just how that gets delivered.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-<footer>
-<p>&copy; 2026 Villitech Dezines &amp; Graphix. All rights reserved.</p>
-<p class="tag">Vintage Craftsmanship. Future Vision. Exceptional Design.</p>
-</footer>
+<section class="section" id="portfolio">
+  <div class="container">
+    <span class="eyebrow reveal">Recent Work</span>
+    <h2 class="section-title reveal">Portfolio</h2>
+    <div class="section-rule reveal"></div>
+    <p class="portfolio-note reveal">Project samples are being added here as they wrap. Check back soon, or reach out directly to see current work.</p>
 
-<script src="villitech-scripts.js"></script>
-
-</body>
-</html>
+    <div class="portfolio-grid">
+      <div class="slot reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 16l5-5 4 4 4-5 5 5"/><circle cx="8" cy="8" r="1.6"/></svg><span>Coming Soon</span></div>
+      <div class="slot reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 16l5-5 4 4 4-5 5 5"/><circle cx="8" cy="8" r="1.6"/></svg><span>Coming Soon</span></div>
+      <div class="slot reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 16l5-5 4 4 4-5 5 5"/><circle cx="8" cy="8" r="1.6"/></svg><span>Coming Soon</span></div>
