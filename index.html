@@ -10,6 +10,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="villitech-styles.css">
 <style>
+.services-grid .svc-icon{width:68px;height:64px;margin-bottom:20px;}
+.services-grid .svc-icon svg{display:block;width:100%;height:100%;}
 @media(min-width:1000px){
 .services-grid{grid-template-columns:repeat(6,1fr);}
 .services-grid .plaque{grid-column:span 2;}
@@ -58,59 +60,62 @@
     <h2 class="section-title reveal">Services</h2>
     <div class="section-rule reveal"></div>
 
+    <!-- the teal colors for the service icons, to match the banner -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="tealA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fbac7"/><stop offset="1" stop-color="#14808d"/></linearGradient><linearGradient id="tealB" gradientUnits="userSpaceOnUse" x1="0" y1="4" x2="0" y2="57"><stop offset="0" stop-color="#8fd8d2"/><stop offset="1" stop-color="#2aa3b0"/></linearGradient></defs></svg>
+
     <div class="services-grid">
 
       <a class="plaque plaque-link reveal" href="logo-branding.html">
-        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/><circle cx="12" cy="12" r="2.4"/></svg></div>
+        <div class="svc-icon"><svg viewBox="0 0 64 60" aria-hidden="true"><path d="M32 2V9" stroke="#d5ece8" stroke-width="2"/><rect x="26.5" y="8.5" width="11" height="17.5" rx="5" fill="url(#tealA)" stroke="#d5ece8" stroke-width="2"/><path d="M30.5 45H33.5V60H30.5Z" fill="#35b9c6"/><path d="M27 28.5H37L56 59C49 51 41 46 32 46C23 46 15 51 8 59Z" fill="url(#tealA)" stroke="#d5ece8" stroke-width="2" stroke-linejoin="round"/><path d="M28.8 30.5H35.2L32 36Z" fill="var(--panel)"/><circle cx="32" cy="40.5" r="2.1" fill="var(--panel)"/></svg></div>
         <h3>Logo &amp; Branding</h3>
         <p>Marks and identity systems built to hold up on a business card or a billboard.</p>
         <span class="plaque-cta">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l5 6-5 6"/></svg></span>
       </a>
 
       <a class="plaque plaque-link reveal" href="digital-art.html">
-        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="4" width="14" height="16" rx="1"/><path d="M17 17.5l4-4 -2.2-2.2 -4 4z"/></svg></div>
+        <div class="svc-icon"><svg viewBox="0 0 64 60" aria-hidden="true"><path fill-rule="evenodd" d="M7 8H53A4 4 0 0 1 57 12V53A4 4 0 0 1 53 57H7A4 4 0 0 1 3 53V12A4 4 0 0 1 7 8ZM8.5 14V50H51.5V14Z" fill="url(#tealA)" stroke="#d5ece8" stroke-width="1.3"/><rect x="26" y="9.6" width="8" height="2.6" rx="1.3" fill="var(--panel)"/><rect x="24" y="52" width="12" height="3" rx="1.5" fill="var(--panel)"/><path d="M14 20L24 31L31 22M24 31L16 30M24 31L17 36M24 31L23 38" fill="none" stroke="#35b9c6" stroke-width="2" stroke-linecap="round"/><path d="M38 45L47 37V45Z" fill="#1b7f8c"/><path d="M54 2.5C57 .5 62 5 60 8.5L37.5 38.5L24 48L29.5 32.5Z" fill="var(--panel)" stroke="var(--panel)" stroke-width="5" stroke-linejoin="round"/><path d="M54 2.5C57 .5 62 5 60 8.5L37.5 38.5L24 48L29.5 32.5Z" fill="url(#tealA)" stroke="#d5ece8" stroke-width="1.7" stroke-linejoin="round"/><path d="M29.5 32.5L37.5 38.5" stroke="#d5ece8" stroke-width="1.7"/></svg></div>
         <h3>Digital Art &amp; Illustration</h3>
         <p>Original artwork for covers, posters, characters, and anything that needs a hand-drawn feel.</p>
         <span class="plaque-cta">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l5 6-5 6"/></svg></span>
       </a>
 
       <a class="plaque plaque-link reveal" href="application-development.html">
-        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/><circle cx="12" cy="19.2" r="0.6" fill="currentColor" stroke="none"/></svg></div>
+        <div class="svc-icon"><svg viewBox="0 0 64 60" aria-hidden="true"><path fill-rule="evenodd" d="M6 5H50A4 4 0 0 1 54 9V42A4 4 0 0 1 50 46H6A4 4 0 0 1 2 42V9A4 4 0 0 1 6 5ZM6 15V42H50V15Z" fill="url(#tealA)"/><g fill="var(--panel)"><circle cx="8.5" cy="10" r="1.8"/><circle cx="14" cy="10" r="1.8"/><circle cx="19.5" cy="10" r="1.8"/></g><path d="M18.5 22L12 28.5L18.5 35M29.5 22L36 28.5L29.5 35M26.5 20L21.5 37" fill="none" stroke="#2cb3c0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="38" y="19" width="25" height="40" rx="5.5" fill="var(--panel)"/><path fill-rule="evenodd" d="M44 21.5H57A4 4 0 0 1 61 25.5V53A4 4 0 0 1 57 57H44A4 4 0 0 1 40 53V25.5A4 4 0 0 1 44 21.5ZM43.3 27V48.5H57.7V27Z" fill="url(#tealA)"/><path d="M46.5 32H54.5M46.5 37H52.5M46.5 42H50.5" stroke="#2cb3c0" stroke-width="2.2" stroke-linecap="round"/><circle cx="50.5" cy="52.6" r="1.7" fill="var(--panel)"/></svg></div>
         <h3>Application Development</h3>
         <p>Full-stack web apps built end to end: Flask/SQLite backends, live deployment, and real-world features like barcode scanning and reporting.</p>
         <span class="plaque-cta">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l5 6-5 6"/></svg></span>
       </a>
 
       <a class="plaque plaque-link reveal" href="game-development.html">
-        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="7" width="18" height="10" rx="5"/><path d="M8 10v4M6 12h4"/><circle cx="15.5" cy="11" r="0.8" fill="currentColor" stroke="none"/><circle cx="17.5" cy="13" r="0.8" fill="currentColor" stroke="none"/></svg></div>
+        <div class="svc-icon"><svg viewBox="0 0 64 60" aria-hidden="true"><path d="M17 15H47L54 19L58.5 31L61 42V46L57.5 50H51L45 38.5H19L13 50H6.5L3 46V42L5.5 31L10 19Z" fill="none" stroke="#4fbcc2" stroke-width="2.8" stroke-linejoin="round"/><g fill="#4fbcc2"><path d="M13.2 24.5H16V27.3H18.8V30.1H16V32.9H13.2V30.1H10.4V27.3H13.2Z"/><rect x="25" y="24.3" width="4.6" height="2.4" rx="1.2"/><rect x="33" y="24.3" width="4.6" height="2.4" rx="1.2"/><circle cx="48.5" cy="23.6" r="2.1"/><circle cx="53.3" cy="28.2" r="2.1"/><circle cx="43.7" cy="28.2" r="2.1"/><circle cx="48.5" cy="32.8" r="2.1"/></g></svg></div>
         <h3>Game Development</h3>
         <p>Original games built in Python and OpenGL, from the physics and graphics to the sound and the release on itch.io.</p>
         <span class="plaque-cta">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l5 6-5 6"/></svg></span>
       </a>
 
       <a class="plaque plaque-link reveal" href="website-design.html">
-        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 4 5.8 4 9s-1.4 6.4-4 9c-2.6-2.6-4-5.8-4-9s1.4-6.4 4-9z"/></svg></div>
+        <div class="svc-icon"><svg viewBox="0 0 64 60" aria-hidden="true"><g fill="none" stroke="url(#tealB)" stroke-width="2.9"><circle cx="32" cy="30.5" r="26.5"/><ellipse cx="32" cy="30.5" rx="13.5" ry="26.5"/><path d="M32 4V57M5.5 30.51H58.5M12 13C23 21.5 41 21.5 52 13M12 48C23 39.5 41 39.5 52 48"/></g></svg></div>
         <h3>Website Design</h3>
         <p>Clean, fast sites that load right the first time, from one-pagers to full small-business builds.</p>
         <span class="plaque-cta">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l5 6-5 6"/></svg></span>
       </a>
 
       <a class="plaque plaque-link reveal" href="apparel-merch.html">
-        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 3l4 2.5L16 3l3 3-2.5 2.5V21H7.5V8.5L5 6z"/></svg></div>
+        <div class="svc-icon"><svg viewBox="0 0 64 60" aria-hidden="true"><path d="M23.5 4.5C26 12 38 12 40.5 4.5L50 7.5L61 17L54.5 27L48 23.5V57H16V23.5L9.5 27L3 17L14 7.5Z" fill="url(#tealA)" stroke="#d5ece8" stroke-width="1.8" stroke-linejoin="round"/><path d="M26 5.5C29 7.4 35 7.4 38 5.5" fill="none" stroke="#7fcfcd" stroke-width="1.8"/><path d="M22 21H30V24L32.5 33.5L35 24V21H42V23.5H40L33.2 41H31.2L24 23.5H22Z" fill="var(--panel)"/></svg></div>
         <h3>Apparel &amp; Merch Design</h3>
         <p>Print-ready art for shirts, hats, and merch, sized and separated for the printer you're using.</p>
         <span class="plaque-cta">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l5 6-5 6"/></svg></span>
       </a>
 
       <a class="plaque plaque-link reveal" href="music-videos.html">
-        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4.5-2.5z"/></svg></div>
+        <div class="svc-icon"><svg viewBox="0 0 64 60" aria-hidden="true"><g fill="url(#tealA)"><path fill-rule="evenodd" d="M19 2A11 11 0 1 1 19 24A11 11 0 1 1 19 2ZM19 4.9A8.1 8.1 0 1 0 19 21.1A8.1 8.1 0 1 0 19 4.9Z"/><path fill-rule="evenodd" d="M43 2A11 11 0 1 1 43 24A11 11 0 1 1 43 2ZM43 4.9A8.1 8.1 0 1 0 43 21.1A8.1 8.1 0 1 0 43 4.9Z"/><circle cx="19" cy="13" r="6.4"/><circle cx="43" cy="13" r="6.4"/><path fill-rule="evenodd" d="M5.5 24H44.5A2.5 2.5 0 0 1 47 26.5V29.5L62 24V48L47 42.5V45.5A2.5 2.5 0 0 1 44.5 48H5.5A2.5 2.5 0 0 1 3 45.5V26.5A2.5 2.5 0 0 1 5.5 24ZM10 29A2 2 0 0 0 8 31V41A2 2 0 0 0 10 43H20.5A2 2 0 0 0 22.5 41V31A2 2 0 0 0 20.5 29ZM34 30.5A5.5 5.5 0 1 0 34 41.5A5.5 5.5 0 1 0 34 30.5ZM57 27.9V44.1L60 45.2V26.8Z"/><circle cx="34" cy="36" r="3.2"/><path d="M11 48H16L10 58H5ZM34 48H39L44 58H39Z"/></g><g fill="var(--panel)"><circle cx="19" cy="13" r="1.6"/><circle cx="16" cy="10.8" r="1.3"/><circle cx="22" cy="10.8" r="1.3"/><circle cx="19" cy="16.6" r="1.3"/><circle cx="43" cy="13" r="1.6"/><circle cx="40" cy="10.8" r="1.3"/><circle cx="46" cy="10.8" r="1.3"/><circle cx="43" cy="16.6" r="1.3"/></g></svg></div>
         <h3>Music Video &amp; Animation</h3>
         <p>Animated music videos and short films, from the concept and the visuals to the final edit and the release on YouTube.</p>
         <span class="plaque-cta">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l5 6-5 6"/></svg></span>
       </a>
 
       <a class="plaque plaque-link reveal" href="character-design.html">
-        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="5" y="8" width="14" height="11" rx="2"/><path d="M12 8V4M9.5 15.5h5M3 12v4M21 12v4"/><circle cx="12" cy="3.4" r="0.8" fill="currentColor" stroke="none"/><circle cx="9.3" cy="12" r="0.9" fill="currentColor" stroke="none"/><circle cx="14.7" cy="12" r="0.9" fill="currentColor" stroke="none"/></svg></div>
+        <div class="svc-icon"><svg viewBox="0 0 64 60" aria-hidden="true"><g fill="url(#tealA)"><circle cx="32" cy="5.5" r="3.6"/><rect x="30.7" y="6" width="2.6" height="8"/><rect x="12" y="20" width="4.6" height="12" rx="1.6"/><rect x="47.4" y="20" width="4.6" height="12" rx="1.6"/><rect x="18" y="12.5" width="28" height="26" rx="6.5"/><rect x="28" y="38" width="8" height="5"/><path d="M7 59C7 47 18 41.5 32 41.5C46 41.5 57 47 57 59Z"/></g><g fill="var(--panel)"><circle cx="26" cy="23.5" r="3.7"/><circle cx="38" cy="23.5" r="3.7"/><rect x="25.5" y="31.2" width="13" height="2.6" rx="1.3"/></g><g fill="#2cb3c0"><circle cx="26" cy="23.5" r="1.5"/><circle cx="38" cy="23.5" r="1.5"/></g><path d="M25.5 46.5L32 57L38.5 46.5" fill="none" stroke="var(--panel)" stroke-width="2.8"/></svg></div>
         <h3>Character Design &amp; Animation</h3>
         <p>Original characters with moves and personality, built to live on a computer desktop or a website.</p>
         <span class="plaque-cta">View Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l5 6-5 6"/></svg></span>
