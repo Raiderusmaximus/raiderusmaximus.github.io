@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Character Design &amp; Animation | Villitech Dezines &amp; Graphix</title>
+<meta name="description" content="Original animated characters by Villitech Dezines &amp; Graphix, built to live on a computer desktop or a website. Meet Von Geiger.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="villitech-styles.css">
+<style>
+/* ---------- THE CHARACTERS ---------- */
+.buddies{padding:20px 0 70px;}
+.buddy-stage{max-width:1180px;margin:0 auto;padding:0 24px 0 284px;}
+.buddy-box{position:relative;background:var(--panel);border:1px solid var(--brass-dim);padding:20px;box-shadow:inset 0 0 0 5px var(--bg), inset 0 0 0 6px var(--line);}
+.buddy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.buddy{background:radial-gradient(circle at 50% 42%, #1b2b3a, #0b1119 72%);border:1px solid var(--line);text-align:center;padding:18px 10px 20px;}
+.buddy .pic{height:200px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:16px;}
+.buddy img,.buddy svg{display:block;max-width:100%;height:100%;width:auto;object-fit:contain;}
+.buddy h3{font-size:1rem;margin:0 0 6px;}
+.buddy p{margin:0;font-size:0.85rem;color:var(--ink-dim);}
+.buddy.on{border-color:var(--brass);}
+.buddy.on p{color:var(--teal);}
+@media(max-width:820px){.buddy-stage{padding:0 16px;}.buddy-box{padding:14px;}.buddy-grid{gap:8px;}.buddy{padding:12px 4px 14px;}.buddy .pic{height:112px;margin-bottom:10px;}.buddy h3{font-size:0.78rem;}.buddy p{font-size:0.72rem;}}
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+<div class="container">
+<span class="brand">
+<button class="gear-btn" id="gearBtn" type="button" aria-label="Spin the gears">
+<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 8.4a3.6 3.6 0 1 0 0 7.2 3.6 3.6 0 0 0 0-7.2zm9.3 2.55-1.84-.31a7.8 7.8 0 0 0-.5-1.2l1.1-1.5a.85.85 0 0 0-.09-1.1l-1.4-1.4a.85.85 0 0 0-1.1-.09l-1.5 1.1a7.8 7.8 0 0 0-1.2-.5l-.31-1.84A.85.85 0 0 0 13.6 3h-2a.85.85 0 0 0-.84.71l-.31 1.84a7.8 7.8 0 0 0-1.2.5l-1.5-1.1a.85.85 0 0 0-1.1.09l-1.4 1.4a.85.85 0 0 0-.09 1.1l1.1 1.5a7.8 7.8 0 0 0-.5 1.2l-1.84.31A.85.85 0 0 0 3 12.4v2a.85.85 0 0 0 .71.84l1.84.31c.13.42.3.82.5 1.2l-1.1 1.5a.85.85 0 0 0 .09 1.1l1.4 1.4a.85.85 0 0 0 1.1.09l1.5-1.1c.38.2.78.37 1.2.5l.31 1.84a.85.85 0 0 0 .84.71h2a.85.85 0 0 0 .84-.71l.31-1.84c.42-.13.82-.3 1.2-.5l1.5 1.1a.85.85 0 0 0 1.1-.09l1.4-1.4a.85.85 0 0 0 .09-1.1l-1.1-1.5c.2-.38.37-.78.5-1.2l1.84-.31a.85.85 0 0 0 .71-.84v-2a.85.85 0 0 0-.71-.84z"/></svg>
+</button>
+VILLITECH
+</span>
+<a class="back-link" href="index.html#services">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg>
+Back to Services
+</a>
+</div>
+</nav>
+
+<header class="project-hero">
+<div class="container">
+<span class="eyebrow">Meet The Team</span>
+<h1>Character Design &amp; Animation</h1>
+<p>Original characters that move, react and perform. Click Von Geiger to see what he can do.</p>
+</div>
+</header>
+
+<section class="buddies" id="buddies">
+  <div class="buddy-stage">
+    <div class="buddy-box">
+      <div class="buddy-grid">
+
+        <!-- Holder 1: Von Geiger -->
+        <div class="buddy on">
+          <div class="pic"><img src="von-geiger/holder.webp" alt="Von Geiger, the Villitech steampunk robot"></div>
+          <h3>Von Geiger</h3>
+          <p>On Duty</p>
+        </div>
+
+        <!-- Holder 2: the female buddy -->
+        <div class="buddy">
+          <div class="pic"><svg viewBox="0 0 120 200" fill="#05080d" stroke="#8a7145" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"><path d="M44 72 C36 76 33 84 32 96 L25 134 L33 136 L43 100 L46 112 C40 122 37 132 38 142 L43 198 L57 198 L60 148 L63 198 L77 198 L82 142 C83 132 80 122 74 112 L77 100 L87 136 L95 134 L88 96 C87 84 84 76 76 72 L66 68 L54 68 Z"/><path d="M40 52 C36 28 46 14 60 14 C74 14 84 28 80 52 C81 60 76 62 72 58 L70 64 C66 70 54 70 50 64 L48 58 C44 62 39 60 40 52 Z"/><path d="M60 14 V4 M52 46 H57 M63 46 H68 M53 84 L60 96 L67 84" fill="none"/></svg></div>
+          <h3>Her Name Is a Secret</h3>
+          <p>Agent in Training</p>
+        </div>
+
+        <!-- Holder 3: the male buddy -->
+        <div class="buddy">
+          <div class="pic"><svg viewBox="0 0 120 200" fill="#05080d" stroke="#8a7145" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"><path d="M44 66 L24 74 C18 78 16 86 16 96 L14 134 L25 136 L30 102 L36 118 L38 198 L56 198 L60 142 L64 198 L82 198 L84 118 L90 102 L95 136 L106 134 L104 96 C104 86 102 78 96 74 L76 66 L66 62 L54 62 Z"/><path d="M44 30 H76 V50 C76 60 68 66 60 66 C52 66 44 60 44 50 Z"/><path d="M36 30 H84 V25 H74 V8 H46 V25 H36 Z"/><path d="M50 44 H57 M63 44 H70 M50 80 L60 98 L70 80" fill="none"/></svg></div>
+          <h3>His Name Is a Secret</h3>
+          <p>Agent in Training</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-row container">
+<a class="btn" href="index.html#contact">Start Your Own Project</a>
+</div>
+
+<footer>
+<p>&copy; 2026 Villitech Dezines &amp; Graphix. All rights reserved.</p>
+<p class="tag">Vintage Craftsmanship. Future Vision. Exceptional Design.</p>
+</footer>
+
+<script src="villitech-scripts.js"></script>
+<script src="von-geiger/von-geiger.js" defer></script>
+
+</body>
+</html>
